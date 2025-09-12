@@ -1,0 +1,61 @@
+{
+  "ai_active": false,
+  "listening": false,
+  "speaking": false,
+  "face_detected": true,
+  "current_song": "Raha Hai Na Tu",
+  "last_message": "\ud83e\udd16 AI system shutting down...",
+  "timestamp": 1754406663.7356515,
+  "messages": [
+    {
+      "text": "\ud83c\udfb5 Starting Spotify...",
+      "type": "system",
+      "timestamp": 1754406619.1835463
+    },
+    {
+      "text": "Face detected",
+      "type": "system",
+      "timestamp": 1754406619.9314156
+    },
+    {
+      "text": "\ud83d\udc41\ufe0f Face detected and user authenticated!",
+      "type": "system",
+      "timestamp": 1754406619.9638379
+    },
+    {
+      "text": "Started playing: Raha Hai Na Tu",
+      "type": "system",
+      "timestamp": 1754406622.2417116
+    },
+    {
+      "text": "Playing your favorite song!",
+      "type": "ai",
+      "timestamp": 1754406622.268814
+    },
+    {
+      "text": "\ud83e\udd16 AI assistant ready for commands!",
+      "type": "system",
+      "timestamp": 1754406623.0177674
+    },
+    {
+      "text": "Face detected",
+      "type": "system",
+      "timestamp": 1754406624.320999
+    },
+    {
+      "text": "\ud83d\udc41\ufe0f Face authentication successful!",
+      "type": "system",
+      "timestamp": 1754406624.3511798
+    },
+    {
+      "text": "\ud83e\udd16 AI system deactivated",
+      "type": "system",
+      "timestamp": 1754406663.7113724
+    },
+    {
+      "text": "\ud83e\udd16 AI system shutting down...",
+      "type": "system",
+      "timestamp": 1754406663.7356515
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "conversations": [
+    {
+      "timestamp": "2025-08-17T17:36:17.463147",
+      "user": "boss",
+      "input": "ismein pata kya ho raha hai ki",
+      "type": "user"
+    },
+    {
+      "timestamp": "2025-08-17T17:36:19.196685",
+      "user": "boss",
+      "response": "I'm not sure what you're referring to. Can you provide more context or clarify your question?",
+      "type": "assistant"
+    },
+    {
+      "timestamp": "2025-08-17T17:37:09.961252",
+      "user": "boss",
+      "input": "mere ko ismein dikkat a raha tha ki kya karta hai yah search karega jaise arijit singh theek hai ab uske niche jo buttons",
+      "type": "user"
+    },
+    {
+      "timestamp": "2025-08-17T17:37:12.118419",
+      "user": "boss",
+      "response": "Aapne kaha ki aapko kisi specific topic par search karna hai, jaise Arijit Singh. Main aapki madad karne ke liye ready hoon. Kya aap mujhe bata sakte hain ki aap kis tarah ke buttons ke baare mein baat kar rahe hain? Aur kya aapko kisi particular information ya action ki zarurat hai?",
+      "type": "assistant"
+    },
+    {
+      "timestamp": "2025-08-17T17:40:40.114646",
+      "user": "boss",
+      "input": "jo chij bolenge",
+      "type": "user"
+    },
+    {
+      "timestamp": "2025-08-17T17:40:41.846260",
+      "user": "boss",
+      "response": "Kya aap mujhe bata sakte hain ki kaun si specific information ya help aap chahte hain? Main aapki madad karne ke liye yahan hoon.",
+      "type": "assistant"
+    },
+    {
+      "timestamp": "2025-08-17T17:41:45.122091",
+      "user": "boss",
+      "input": "camera",
+      "type": "user"
+    },
+    {
+      "timestamp": "2025-08-17T17:41:48.323290",
+      "user": "boss",
+      "response": "Sure, how can I assist you with cameras? Are you looking for information on types of cameras, recommendations, tips on using cameras, or something else related to cameras? Just let me know how I can help!",
+      "type": "assistant"
+    },
+    {
+      "timestamp": "2025-08-17T17:43:39.455764",
+      "user": "boss",
+      "input": "main isko bulata hun",
+      "type": "user"
+    },
+    {
+      "timestamp": "2025-08-17T17:43:41.370235",
+      "user": "boss",
+      "response": "Apne device ko kis naam se bulana chahiye?",
+      "type": "assistant"
+    }
+  ],
+  "user_preferences": {
+    "boss": {}
+  },
+  "learned_patterns": {},
+  "command_history": [],
+  "user_profiles": {},
+  "last_updated": "2025-08-17T17:43:41.372526"
+}
